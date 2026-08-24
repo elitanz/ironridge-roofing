@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Ironridge Roofing &amp; Exteriors | Roof Replacement, Storm &amp; Gutters — Blaine, MN</title>
+<meta name="description" content="Ironridge Roofing &amp; Exteriors — roof replacement, storm and hail response, gutters, ice dams and siding for the north metro. Free inspections, 24-hour emergency tarping. (Design demo.)">
+<meta name="theme-color" content="#0F1519">
+<meta property="og:title" content="Ironridge Roofing &amp; Exteriors — Blaine, MN">
+<meta property="og:description" content="Roof replacement, storm response, gutters and siding for the north metro. Free inspections. 24-hour tarping.">
+<meta property="og:image" content="images/hero.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"RoofingContractor",
+  "name":"Ironridge Roofing & Exteriors",
+  "image":"images/hero.jpg",
+  "telephone":"+16124038376",
+  "priceRange":"$$",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"1180 Paul Pkwy NE",
+    "addressLocality":"Blaine",
+    "addressRegion":"MN",
+    "postalCode":"55434",
+    "addressCountry":"US"
+  },
+  "areaServed":"North metro Minneapolis–St. Paul, Minnesota",
+  "description":"Roof replacement, storm and hail response, gutters, ice dams and siding. Design demonstration — Ironridge is a fictional business.",
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"14:00"}
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --ink:#0F1519;
+  --steel:#18222A;
+  --steel-2:#22303A;
+  --line-d:rgba(255,255,255,.13);
+  --paper:#EDF1F2;
+  --paper-2:#DFE6E9;
+  --line-l:rgba(15,21,25,.16);
+  --text-d:#0F1519;
+  --text-d2:#49585F;
+  --text-l:#EDF1F2;
+  --text-l2:#A9BAC4;
+  --yellow:#F2C230;
+  --yellow-2:#FFD558;
+  --sky:#7FA0B5;
+  --fd:'Big Shoulders Display',Impact,sans-serif;
+  --fb:'IBM Plex Sans',system-ui,sans-serif;
+  --fm:'IBM Plex Mono',monospace;
+  --gut:clamp(1.15rem,4.6vw,4rem);
+  --maxw:1340px;
+  --navh:72px;
+}
+
+html{overflow-x:hidden;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--ink);color:var(--text-l);
+  font-family:var(--fb);font-size:16.5px;line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+/* without background/border here, bare <button>s (the burger, the menu close)
+   inherit the UA's grey `buttonface` and render as a solid light box */
+button{font:inherit;color:inherit;background:none;border:0}
+input,select{font:inherit;color:inherit}
+::selection{background:var(--yellow);color:#000}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+[id]{scroll-margin-top:calc(var(--navh) + 16px)}
+
+/* ── type ─────────────────────────────────────────── */
+.disp{
+  font-family:var(--fd);font-weight:800;text-transform:uppercase;
+  font-size:clamp(2.6rem,6.6vw,5.4rem);line-height:.86;letter-spacing:.002em;
+}
+.disp-sm{
+  font-family:var(--fd);font-weight:700;text-transform:uppercase;
+  font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:.92;
+}
+.disp em,.disp-sm em{font-style:normal;color:var(--yellow)}
+.kicker{
+  font-family:var(--fm);font-size:.7rem;font-weight:500;
+  letter-spacing:.17em;text-transform:uppercase;color:var(--yellow);
+  display:flex;align-items:center;gap:.8rem;
+}
+.kicker::before{content:'';width:22px;height:2px;background:var(--yellow);flex:0 0 auto}
+.lede{font-size:1.03rem;color:var(--text-l2);max-width:48ch;line-height:1.7}
+.on-light .lede{color:var(--text-d2)}
+.on-light .kicker{color:#7A5E00}
+/* --yellow is only legible on the dark bands; light bands need the dark gold */
+.on-light .disp em,.on-light .disp-sm em{color:#7A5E00}
+.on-light .kicker::before{background:#7A5E00}
+
+/* ── buttons — square, industrial. No pills anywhere. ── */
+.btn{
+  display:inline-flex;align-items:center;gap:.7rem;
+  font-family:var(--fm);font-size:.8rem;font-weight:500;
+  letter-spacing:.11em;text-transform:uppercase;
+  padding:1.05rem 1.7rem;border:2px solid transparent;border-radius:2px;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+  cursor:pointer;
+}
+.btn svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-y{background:var(--yellow);color:#0F1519;border-color:var(--yellow)}
+.btn-y:hover{background:var(--yellow-2);border-color:var(--yellow-2);transform:translateY(-2px)}
+.btn-o{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-o:hover{border-color:#fff;background:#fff;color:var(--ink);transform:translateY(-2px)}
+.btn-d{border-color:var(--ink);color:var(--ink)}
+.btn-d:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+
+/* ── NAV — hidden until past the hero ─────────────── */
+.nav{
+  position:fixed;inset:0 0 auto 0;z-index:50;height:var(--navh);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 var(--gut);
+  background:rgba(15,21,25,.93);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-d);
+  opacity:0;transform:translateY(-14px);pointer-events:none;
+  transition:opacity .35s ease,transform .35s cubic-bezier(.16,1,.3,1),
+             background .4s ease,border-color .4s ease;
+}
+.nav.show{opacity:1;transform:none;pointer-events:auto}
+.brand{display:flex;align-items:baseline;gap:.5rem;font-family:var(--fd);font-weight:800;font-size:1.62rem;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.brand i{font-style:normal;color:var(--yellow)}
+.brand span{font-family:var(--fm);font-size:.55rem;letter-spacing:.16em;color:var(--text-l2);text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:2rem}
+.nav-links a{font-family:var(--fm);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-l2);transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-tel{color:#fff !important}
+.nav-links a.nav-cta{padding:.62rem 1.15rem;font-size:.73rem;background:var(--yellow);color:#0F1519;border:2px solid var(--yellow);border-radius:2px;font-weight:500;transition:background .2s,transform .15s}
+.nav-links a.nav-cta:hover{background:var(--yellow-2);border-color:var(--yellow-2);color:#0F1519;transform:translateY(-1px)}
+/* inverts over the light bands */
+.nav.light{background:rgba(237,241,242,.95);border-bottom-color:var(--line-l)}
+.nav.light .brand{color:var(--ink)}
+.nav.light .brand span{color:var(--text-d2)}
+.nav.light .nav-links a{color:var(--text-d2)}
+.nav.light .nav-links a:hover,.nav.light .nav-tel{color:var(--ink) !important}
+.nav.light .nav-links a.nav-cta{color:#0F1519}
+.navburger{display:none;width:42px;height:42px;align-items:center;justify-content:center;margin-right:-9px}
+.navburger svg{width:26px;height:26px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;fill:none}
+.nav.light .navburger{color:var(--ink)}
+
+/* full-screen menu */
+.menu{
+  position:fixed;top:0;left:0;right:0;bottom:0;height:100dvh;z-index:100;
+  background:var(--ink);display:flex;flex-direction:column;
+  opacity:0;pointer-events:none;transition:opacity .3s ease;
+}
+.menu.open{opacity:1;pointer-events:auto}
+.menu-top{height:var(--navh);flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);border-bottom:1px solid var(--line-d)}
+.menu-close{width:42px;height:42px;display:flex;align-items:center;justify-content:center;margin-right:-9px}
+.menu-close svg{width:26px;height:26px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;fill:none}
+.menu-body{flex:1 1 auto;overflow-y:auto;padding:clamp(1.4rem,6vw,2.6rem) var(--gut)}
+.menu-body a{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:var(--fd);font-weight:700;text-transform:uppercase;
+  font-size:clamp(2rem,9vw,2.9rem);line-height:1;
+  padding:.5em 0;border-bottom:1px solid var(--line-d);
+}
+.menu-body a b{font-family:var(--fm);font-size:.6rem;font-weight:500;letter-spacing:.16em;color:var(--yellow)}
+.menu-foot{padding:1.5rem var(--gut) 2rem;border-top:1px solid var(--line-d)}
+.menu-foot .btn{width:100%;justify-content:center}
+.menu-foot p{font-family:var(--fm);font-size:.7rem;letter-spacing:.07em;color:var(--text-l2);margin-top:.9rem;text-align:center}
+body.locked{overflow:hidden}
+
+/* ── HERO ─────────────────────────────────────────── */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:var(--ink)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:116%;object-fit:cover;object-position:52% 42%;will-change:transform}
+.hero-media::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(9,13,16,.5) 0%,rgba(9,13,16,.05) 30%,rgba(9,13,16,.35) 62%,rgba(9,13,16,.92) 100%);
+}
+.hero-in{position:absolute;inset:auto 0 0 0;z-index:2;padding-bottom:clamp(3.6rem,9vh,6.4rem)}
+.hero h1{
+  font-family:var(--fd);font-weight:800;text-transform:uppercase;color:#fff;
+  font-size:clamp(2.7rem,8.2vw,7.2rem);line-height:.84;letter-spacing:.002em;
+  max-width:19ch;margin-top:clamp(1rem,2.6vh,1.7rem);
+}
+.hero h1 em{font-style:normal;color:var(--yellow)}
+.hero-cta{margin-top:clamp(1.6rem,3.4vh,2.5rem)}
+.hero .kicker{color:#fff}
+.hero .kicker::before{background:var(--yellow)}
+.hero-rise{opacity:0;transform:translateY(24px);transition:opacity .85s cubic-bezier(.16,1,.3,1),transform .85s cubic-bezier(.16,1,.3,1)}
+.hero.ready .hero-rise{opacity:1;transform:none}
+.hero.ready .hero-rise.r2{transition-delay:.12s}
+.hero.ready .hero-rise.r3{transition-delay:.24s}
+.hero.shown .hero-rise{transition:none!important;opacity:1!important;transform:none!important}
+
+/* ── the page lifts over the hero — hard edged, not rounded ── */
+.lift{
+  --overlap:46px;
+  position:relative;z-index:5;
+  margin-top:calc(-1 * var(--overlap));
+  background:var(--ink);
+  box-shadow:0 -30px 60px -26px rgba(0,0,0,.85);
+}
+/* the alert slab carries the overlap, so its text still starts below the fold */
+.alert{padding-top:var(--overlap)}
+
+/* ── ALERT STRIP ──────────────────────────────────── */
+.alert{background:var(--yellow);color:#0F1519}
+.alert .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.4rem;flex-wrap:wrap;padding-top:1.35rem;padding-bottom:1.35rem}
+.alert-l{display:flex;align-items:center;gap:1rem}
+.alert-l svg{width:26px;height:26px;stroke:#0F1519;stroke-width:1.8;fill:none;flex:0 0 auto}
+.alert b{font-family:var(--fd);font-weight:800;text-transform:uppercase;font-size:1.5rem;line-height:1;display:block}
+.alert p{font-family:var(--fm);font-size:.76rem;letter-spacing:.05em;margin-top:.2rem}
+.alert a{
+  font-family:var(--fd);font-weight:800;font-size:1.6rem;text-transform:uppercase;
+  border-bottom:3px solid #0F1519;line-height:1.05;white-space:nowrap;
+}
+.alert a:hover{color:#5A4600;border-color:#5A4600}
+
+/* ── SERVICES — sticky left, scrolling right ──────── */
+.svc{padding:clamp(4rem,8vw,7rem) 0}
+.svc-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+.svc-left{position:sticky;top:calc(var(--navh) + clamp(1.4rem,4vw,3rem));align-self:start}
+.svc-left h2{margin:1.1rem 0 1.3rem}
+.svc-count{
+  display:flex;align-items:baseline;gap:.5rem;margin-top:2.2rem;
+  font-family:var(--fd);font-weight:700;font-size:3.4rem;line-height:1;color:var(--yellow);
+}
+.svc-count s{font-family:var(--fm);font-size:.8rem;text-decoration:none;color:var(--text-l2);letter-spacing:.12em}
+.svc-item{border-top:1px solid var(--line-d);padding-top:1.6rem;padding-bottom:clamp(2.4rem,5vw,3.4rem)}
+.svc-item:last-child{padding-bottom:0}
+.svc-fig{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--steel-2);margin-bottom:1.4rem}
+.svc-fig img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.svc-item:hover .svc-fig img{transform:scale(1.045)}
+.svc-fig b{
+  position:absolute;left:0;top:0;background:var(--yellow);color:#0F1519;
+  font-family:var(--fm);font-size:.7rem;font-weight:500;letter-spacing:.14em;padding:.42rem .8rem;
+}
+.svc-item h3{font-family:var(--fd);font-weight:700;text-transform:uppercase;font-size:clamp(1.7rem,3vw,2.3rem);line-height:.95;margin-bottom:.6rem}
+.svc-item p{color:var(--text-l2);max-width:52ch}
+.svc-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.1rem}
+.svc-tags span{font-family:var(--fm);font-size:.7rem;letter-spacing:.06em;color:var(--sky);border:1px solid var(--line-d);padding:.24rem .62rem}
+
+/* ── MATERIALS COMPARE ────────────────────────────── */
+.mat{background:var(--steel);padding:clamp(4rem,8vw,7rem) 0}
+.mat-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.cmp{position:relative;aspect-ratio:21/9;overflow:hidden;background:var(--steel-2);-webkit-user-select:none;user-select:none}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp-a{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.cmp-tag{
+  position:absolute;bottom:1rem;z-index:3;pointer-events:none;
+  font-family:var(--fm);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+  background:rgba(15,21,25,.82);color:#fff;padding:.45rem .8rem;
+}
+.cmp-tag.l{left:1rem}
+.cmp-tag.r{right:1rem}
+.cmp-bar{position:absolute;top:0;bottom:0;z-index:4;width:3px;background:var(--yellow);left:var(--p,50%);transform:translateX(-50%);pointer-events:none}
+.cmp-knob{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:52px;height:52px;border-radius:50%;background:var(--yellow);
+  display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.5);
+}
+.cmp-knob svg{width:24px;height:24px;stroke:#0F1519;stroke-width:2;fill:none}
+.cmp-range{
+  position:absolute;inset:0;z-index:5;width:100%;height:100%;
+  margin:0;opacity:0;cursor:ew-resize;
+}
+.mat-legend{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-d);margin-top:1px}
+.mat-legend div{background:var(--steel);padding:1.5rem 1.4rem}
+.mat-legend h4{font-family:var(--fd);font-weight:700;text-transform:uppercase;font-size:1.35rem;line-height:1;margin-bottom:.7rem}
+.mat-legend h4 i{font-style:normal;color:var(--yellow)}
+.mat-legend dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;font-size:.9rem}
+.mat-legend dt{font-family:var(--fm);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-l2);padding-top:.15rem}
+.mat-legend dd{color:var(--text-l)}
+
+/* ── ESTIMATE (light band) ────────────────────────── */
+.est{background:var(--paper);color:var(--text-d);padding:clamp(4rem,8vw,7rem) 0}
+.est h2{margin:1.1rem 0 1rem;color:var(--ink)}
+.est-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,4rem);align-items:start;margin-top:clamp(2rem,4vw,3rem)}
+.field{margin-bottom:2rem}
+.field>label{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;font-family:var(--fm);font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--text-d2);margin-bottom:.9rem}
+.field>label b{font-family:var(--fd);font-weight:700;font-size:1.5rem;color:var(--ink);letter-spacing:0}
+input[type=range].slider{
+  -webkit-appearance:none;appearance:none;width:100%;height:4px;
+  background:var(--line-l);border-radius:0;outline:none;
+}
+input[type=range].slider::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:2px;
+  background:var(--ink);border:3px solid var(--yellow);cursor:ew-resize;
+}
+input[type=range].slider::-moz-range-thumb{
+  width:26px;height:26px;border-radius:2px;background:var(--ink);
+  border:3px solid var(--yellow);cursor:ew-resize;
+}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:1px;background:var(--line-l);border:1px solid var(--line-l)}
+.seg button{
+  background:var(--paper);padding:.85rem .5rem;cursor:pointer;border:0;
+  font-family:var(--fm);font-size:.74rem;letter-spacing:.06em;color:var(--text-d2);
+  transition:background .2s,color .2s;
+}
+.seg button:hover{background:var(--paper-2)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
+.est-out{background:var(--ink);color:var(--text-l);padding:clamp(1.8rem,4vw,2.6rem);position:relative}
+.est-out::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--yellow)}
+.est-out .k{font-family:var(--fm);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-l2)}
+.est-out .fig{font-family:var(--fd);font-weight:800;font-size:clamp(2.4rem,5.4vw,3.6rem);line-height:1;color:var(--yellow);margin:.6rem 0 .3rem;letter-spacing:.005em}
+.est-out .sub{font-size:.92rem;color:var(--text-l2)}
+.est-out ul{list-style:none;margin:1.6rem 0;border-top:1px solid var(--line-d)}
+.est-out li{display:flex;justify-content:space-between;gap:1rem;padding:.62rem 0;border-bottom:1px solid var(--line-d);font-size:.9rem}
+.est-out li span:first-child{font-family:var(--fm);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--text-l2)}
+.est-note{font-family:var(--fm);font-size:.72rem;line-height:1.6;color:var(--text-l2);margin-bottom:1.4rem}
+.est-out .btn{width:100%;justify-content:center}
+
+.est-why{border-top:1px solid var(--line-l);padding-top:1.5rem;margin-top:.5rem}
+.est-why h4{font-family:var(--fm);font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;color:var(--text-d2);font-weight:500;margin-bottom:.8rem}
+.est-why p{font-size:.94rem;color:var(--text-d2);max-width:46ch}
+.est-why p+p{margin-top:.8rem}
+
+/* ── PROCESS TIMELINE ─────────────────────────────── */
+.proc{padding:clamp(4rem,8vw,7rem) 0}
+.proc-head{margin-bottom:clamp(2.4rem,5vw,3.6rem)}
+.proc-head h2{margin-top:1.1rem}
+.proc-rail{position:relative}
+.proc-line{position:absolute;top:19px;left:0;right:0;height:2px;background:var(--line-d)}
+.proc-line i{display:block;height:100%;width:0;background:var(--yellow);transition:width .1s linear}
+.proc-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(1rem,2.4vw,2rem);position:relative}
+.step .dot{
+  width:38px;height:38px;border-radius:50%;background:var(--ink);
+  border:2px solid var(--line-d);display:grid;place-items:center;
+  font-family:var(--fm);font-size:.76rem;color:var(--text-l2);
+  transition:background .35s,border-color .35s,color .35s;position:relative;z-index:2;
+}
+.step.on .dot{background:var(--yellow);border-color:var(--yellow);color:#0F1519;font-weight:500}
+.step h3{font-family:var(--fd);font-weight:700;text-transform:uppercase;font-size:1.28rem;line-height:1;margin:1.2rem 0 .5rem}
+.step p{font-size:.9rem;color:var(--text-l2)}
+.step .meta{font-family:var(--fm);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--yellow);margin-top:.7rem;opacity:0;transition:opacity .35s}
+.step.on .meta{opacity:1}
+
+.tript{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,1.8vw,1.4rem);margin-top:clamp(3rem,6vw,4.5rem)}
+.tript .tp{aspect-ratio:4/3;overflow:hidden;background:var(--steel-2)}
+.tript img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.tript figure:hover img{transform:scale(1.05)}
+.tript figcaption{font-family:var(--fm);font-size:.71rem;letter-spacing:.09em;text-transform:uppercase;color:var(--text-l2);margin-top:.85rem;border-top:1px solid var(--line-d);padding-top:.7rem}
+
+/* ── GALLERY (light band) ─────────────────────────── */
+.gal{background:var(--paper);color:var(--text-d);padding:clamp(4rem,8vw,7rem) 0}
+.gal h2{color:var(--ink);margin-top:1.1rem}
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(1.6rem,3.4vw,2.4rem)}
+.filters{display:flex;gap:1px;background:var(--line-l);border:1px solid var(--line-l);flex-wrap:wrap}
+.filters button{
+  background:var(--paper);border:0;cursor:pointer;padding:.72rem 1.15rem;
+  font-family:var(--fm);font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-d2);
+  transition:background .2s,color .2s;
+}
+.filters button:hover{background:var(--paper-2)}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--yellow)}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,1.8vw,1.4rem)}
+.card{background:var(--paper-2);overflow:hidden;position:relative;transition:opacity .35s,transform .35s}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.card:hover img{transform:scale(1.05)}
+.card .cap{padding:1rem 1.1rem 1.2rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.card h3{font-family:var(--fd);font-weight:700;text-transform:uppercase;font-size:1.22rem;line-height:1.05;color:var(--ink)}
+.card .loc{font-family:var(--fm);font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-d2);margin-top:.3rem}
+.card .cat{font-family:var(--fm);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#7A5E00;white-space:nowrap}
+.card.hide{display:none}
+
+/* ── PROOF ────────────────────────────────────────── */
+.proof{background:var(--steel);padding:clamp(4rem,8vw,7rem) 0}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line-d);margin-top:clamp(2rem,4vw,3rem)}
+.rev{background:var(--steel);padding:2rem 1.7rem}
+.rev .stars{color:var(--yellow);letter-spacing:.18em;font-size:.9rem;margin-bottom:1rem}
+.rev p{font-size:1rem;line-height:1.62}
+.rev .who{font-family:var(--fm);font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;color:var(--text-l2);margin-top:1.3rem}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-d);margin-top:1px}
+.trust div{background:var(--steel);padding:1.5rem 1.4rem}
+.trust .n{font-family:var(--fd);font-weight:800;font-size:2.3rem;line-height:1;color:var(--yellow)}
+.trust .l{font-family:var(--fm);font-size:.69rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-l2);margin-top:.5rem}
+
+/* ── CONTACT ──────────────────────────────────────── */
+.contact{padding:clamp(4rem,8vw,7rem) 0 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.contact h2{margin:1.1rem 0 1.5rem}
+.ci{display:flex;gap:1rem;align-items:flex-start;padding:1.05rem 0;border-bottom:1px solid var(--line-d)}
+.ci:first-of-type{border-top:1px solid var(--line-d)}
+.ci svg{width:17px;height:17px;stroke:var(--yellow);stroke-width:1.8;fill:none;flex:0 0 auto;margin-top:.32rem}
+.ci .lab{font-family:var(--fm);font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:var(--text-l2)}
+.ci .val{font-size:1.02rem;margin-top:.12rem}
+.ci .val a:hover{color:var(--yellow)}
+.c-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.8rem}
+.map{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--steel-2);border:1px solid var(--line-d)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.92)}
+.map-note{font-family:var(--fm);font-size:.7rem;letter-spacing:.08em;color:var(--text-l2);margin-top:.8rem}
+
+/* ── CLOSING ──────────────────────────────────────── */
+.closing{position:relative;margin-top:clamp(4rem,8vw,6rem);overflow:hidden;background:var(--ink)}
+.closing-bg{position:absolute;inset:0;overflow:hidden}
+.closing-bg img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.closing-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,13,16,.72),rgba(9,13,16,.88))}
+.closing-in{position:relative;z-index:2;text-align:center;padding:clamp(3.6rem,8vw,6rem) 0}
+.closing-in .kicker{justify-content:center;color:var(--yellow)}
+.closing-in h2{font-family:var(--fd);font-weight:800;text-transform:uppercase;font-size:clamp(2.3rem,6vw,4.6rem);line-height:.88;margin:1.1rem auto 1.5rem;max-width:18ch;color:#fff}
+.closing-in h2 em{font-style:normal;color:var(--yellow)}
+
+/* ── FOOTER ───────────────────────────────────────── */
+footer{background:#0A0F12;color:var(--text-l2);padding:clamp(3rem,6vw,4.4rem) 0 2.2rem}
+.f-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:2.4rem;padding-bottom:2.4rem;border-bottom:1px solid var(--line-d)}
+footer .brand{color:#fff;margin-bottom:.9rem}
+.f-grid p{font-size:.92rem;max-width:36ch}
+.f-col h4{font-family:var(--fm);font-size:.67rem;letter-spacing:.15em;text-transform:uppercase;color:var(--sky);margin-bottom:1rem;font-weight:500}
+.f-col a{display:block;font-size:.93rem;padding:.26rem 0;transition:color .2s}
+.f-col a:hover{color:#fff}
+.f-base{display:flex;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;padding-top:1.7rem}
+.f-base p{font-family:var(--fm);font-size:.7rem;letter-spacing:.06em;color:#7E8E97}
+.f-base p b{color:var(--text-l2);font-weight:400}
+
+/* ── sticky mobile bar — hidden until scroll ──────── */
+.mbar{
+  display:none;position:fixed;inset:auto 0 0 0;z-index:60;
+  background:var(--ink);border-top:2px solid var(--yellow);
+  transform:translateY(120%);transition:transform .38s cubic-bezier(.16,1,.3,1);
+}
+.mbar.show{transform:translateY(0)}
+.mbar .in{display:grid;grid-template-columns:repeat(3,1fr)}
+.mbar a{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.24rem;
+  height:62px;color:#fff;font-family:var(--fm);font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;
+  border-right:1px solid var(--line-d);
+}
+.mbar a:last-child{border-right:0}
+.mbar a svg{width:17px;height:17px;stroke:var(--yellow);stroke-width:1.9;fill:none}
+
+/* ── reveals ──────────────────────────────────────── */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* ── responsive ───────────────────────────────────── */
+@media(max-width:1040px){
+  .svc-grid{grid-template-columns:1fr;gap:2.4rem}
+  .svc-left{position:static}
+  .svc-count{margin-top:1.4rem}
+  .est-grid,.contact-grid{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .rev-grid{grid-template-columns:1fr}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .proc-steps{grid-template-columns:repeat(3,1fr);gap:2rem 1.4rem}
+  .proc-line{display:none}
+}
+@media(max-width:820px){
+  .nav-links{display:none}
+  .navburger{display:flex}
+  .mbar{display:block}
+  body{padding-bottom:62px}
+  .mat-legend{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:1fr}
+  .tript{grid-template-columns:1fr}
+  .proc-steps{grid-template-columns:1fr;gap:0}
+  .step{display:grid;grid-template-columns:38px 1fr;gap:0 1.1rem;padding-bottom:1.9rem;position:relative}
+  .step:not(:last-child)::after{content:'';position:absolute;left:18px;top:44px;bottom:4px;width:2px;background:var(--line-d)}
+  .step h3{margin-top:.35rem;grid-column:2}
+  .step p,.step .meta{grid-column:2}
+  .step .meta{opacity:1}
+  .cmp{aspect-ratio:4/3}
+  .alert .wrap{flex-direction:column;align-items:flex-start;gap:1rem}
+  .f-grid{grid-template-columns:1fr}
+  .trust{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .hero-media img{object-position:56% center}
+  .hero .kicker{display:block;font-size:.6rem;letter-spacing:.1em;line-height:1.7}
+  .hero .kicker::before{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,.hero-rise{opacity:1;transform:none}
+  .step .meta{opacity:1}
+  .step .dot{background:var(--yellow);border-color:var(--yellow);color:#0F1519}
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav class="nav" id="nav">
+  <a class="brand" href="#top">Iron<i>ridge</i><span>Est. 2009</span></a>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#materials">Materials</a>
+    <a href="#estimate">Estimate</a>
+    <a href="#work">Work</a>
+    <a href="tel:+16124038376" class="nav-tel">(612) 403-8376</a>
+    <a href="#contact" class="nav-cta">Free inspection</a>
+  </div>
+  <button class="navburger" id="navburger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+</nav>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <div class="menu-top">
+    <span class="brand">Iron<i>ridge</i><span>Est. 2009</span></span>
+    <button class="menu-close" id="menuclose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="menu-body">
+    <a href="#services">Services<b>01</b></a>
+    <a href="#materials">Materials<b>02</b></a>
+    <a href="#estimate">Estimate<b>03</b></a>
+    <a href="#process">Process<b>04</b></a>
+    <a href="#work">Work<b>05</b></a>
+    <a href="#contact">Contact<b>06</b></a>
+  </div>
+  <div class="menu-foot">
+    <a href="tel:+16124038376" class="btn btn-y">Call (612) 403-8376</a>
+    <p>Blaine, MN · North metro</p>
+  </div>
+</div>
+
+<!-- ── HERO ── -->
+<header class="hero" id="top">
+  <div class="hero-media">
+    <img id="heroImg" src="images/hero.jpg" alt="A roofer in a safety harness laying shingles on a steep roof under storm clouds" fetchpriority="high" width="1700" height="1133">
+  </div>
+  <div class="hero-in">
+    <div class="wrap">
+      <span class="kicker hero-rise">Roofing &amp; exteriors · North metro Minnesota</span>
+      <h1 class="hero-rise r2">Built for the <em>worst week</em> of the year.</h1>
+      <div class="hero-cta hero-rise r3">
+        <a href="#estimate" class="btn btn-y">
+          Price my roof
+          <svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="lift">
+
+  <!-- ── ALERT ── -->
+  <div class="alert">
+    <div class="wrap">
+      <div class="alert-l">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9v4M12 17h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        <div>
+          <b>Hail or wind damage?</b>
+          <p>We tarp within 24 hours — then deal with the insurance company for you.</p>
+        </div>
+      </div>
+      <a href="tel:+16124038376">(612) 403-8376</a>
+    </div>
+  </div>
+
+  <!-- ── SERVICES ── -->
+  <section class="svc" id="services">
+    <div class="wrap svc-grid">
+      <div class="svc-left">
+        <span class="kicker rv">01 / What we do</span>
+        <h2 class="disp rv d1">Everything from the <em>ridge down.</em></h2>
+        <p class="lede rv d2">One crew, four trades, no subcontractors we haven't worked with for years. If water is getting in, it is our problem to find.</p>
+        <div class="svc-count rv d3"><span id="svcNum">01</span><s>/ 04</s></div>
+      </div>
+
+      <div class="svc-right" id="svcList">
+        <article class="svc-item rv" data-i="1">
+          <div class="svc-fig"><b>01</b><img src="images/svc-roof.jpg" alt="Roofer laying bundles of architectural shingles across a new roof deck" loading="lazy"></div>
+          <h3>Roof replacement</h3>
+          <p>Full tear-off to the deck, new ice-and-water shield at every eave and valley, synthetic underlayment, then the shingle you picked. We replace rotten decking at cost, not at a markup.</p>
+          <div class="svc-tags"><span>Tear-off</span><span>Deck repair</span><span>Ridge vent</span><span>Most roofs in 1 day</span></div>
+        </article>
+        <article class="svc-item rv" data-i="2">
+          <div class="svc-fig"><b>02</b><img src="images/svc-storm.jpg" alt="A house mid tear-off with protective tarps over the landscaping" loading="lazy"></div>
+          <h3>Storm &amp; hail response</h3>
+          <p>Emergency tarping within 24 hours, then a documented inspection with photos your adjuster will actually accept. We meet the adjuster on site so nothing gets missed or argued twice.</p>
+          <div class="svc-tags"><span>24hr tarping</span><span>Adjuster meetings</span><span>Photo documentation</span></div>
+        </article>
+        <article class="svc-item rv" data-i="3">
+          <div class="svc-fig"><b>03</b><img src="images/svc-gutter.jpg" alt="Heavy icicles hanging from the gutter edge of a snow covered roof" loading="lazy"></div>
+          <h3>Gutters &amp; ice dams</h3>
+          <p>Six-inch seamless gutters rolled on site, plus the boring fix most people skip — attic insulation and ventilation, which is what actually stops the ice dam coming back next January.</p>
+          <div class="svc-tags"><span>6" seamless</span><span>Steam removal</span><span>Attic ventilation</span><span>Heat cable</span></div>
+        </article>
+        <article class="svc-item rv" data-i="4">
+          <div class="svc-fig"><b>04</b><img src="images/svc-siding.jpg" alt="Clean horizontal lap siding with a downspout running down the wall" loading="lazy"></div>
+          <h3>Siding, soffit &amp; fascia</h3>
+          <p>Fiber cement, steel and vinyl. Usually booked alongside a roof so the whole exterior matches and you only pay to stage the job once.</p>
+          <div class="svc-tags"><span>Fiber cement</span><span>Steel</span><span>Soffit &amp; fascia</span><span>Trim wrap</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MATERIALS COMPARE ── -->
+  <section class="mat" id="materials">
+    <div class="wrap">
+      <div class="mat-head">
+        <div>
+          <span class="kicker rv">02 / Materials</span>
+          <h2 class="disp rv d1" style="margin-top:1.1rem">Drag to <em>compare.</em></h2>
+        </div>
+        <p class="lede rv d2">The two systems we install most. Both handle a Minnesota winter — they just cost, last and sound different.</p>
+      </div>
+
+      <div class="cmp rv" id="cmp">
+        <img src="images/mat-b.jpg" alt="Close view of a dark standing-seam steel roof panel" loading="lazy">
+        <div class="cmp-a"><img src="images/mat-a.jpg" alt="Close view of the granulated surface of an architectural asphalt shingle" loading="lazy"></div>
+        <span class="cmp-tag l">Architectural asphalt</span>
+        <span class="cmp-tag r">Standing-seam steel</span>
+        <div class="cmp-bar"><span class="cmp-knob">
+          <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg>
+        </span></div>
+        <input class="cmp-range" id="cmpRange" type="range" min="0" max="100" value="50" step="0.1"
+               aria-label="Compare architectural asphalt with standing-seam steel">
+      </div>
+
+      <div class="mat-legend rv">
+        <div>
+          <h4>Architectural <i>asphalt</i></h4>
+          <dl>
+            <dt>Life</dt><dd>30–50 years</dd>
+            <dt>Cost</dt><dd>$ — about 9 in 10 roofs we do</dd>
+            <dt>Best for</dt><dd>Complex rooflines, tight budgets, matching the neighbours</dd>
+          </dl>
+        </div>
+        <div>
+          <h4>Standing-seam <i>steel</i></h4>
+          <dl>
+            <dt>Life</dt><dd>50+ years</dd>
+            <dt>Cost</dt><dd>$$$ — roughly double</dd>
+            <dt>Best for</dt><dd>Sheds snow, no exposed fasteners, cabins and steep pitches</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ESTIMATE ── -->
+  <section class="est on-light" id="estimate" data-light>
+    <div class="wrap">
+      <span class="kicker rv">03 / Instant estimate</span>
+      <h2 class="disp rv d1">Ballpark it in <em>ten seconds.</em></h2>
+      <p class="lede rv d2">Three questions. No email, no phone number, no salesperson calling you at dinner.</p>
+
+      <div class="est-grid">
+        <div class="rv d1">
+          <div class="field">
+            <label for="sqft">Roof size <b><span id="sqftOut">2,200</span> sq ft</b></label>
+            <input class="slider" type="range" id="sqft" min="800" max="4500" step="50" value="2200">
+          </div>
+
+          <div class="field">
+            <label id="matLabel">Material</label>
+            <div class="seg" role="group" aria-labelledby="matLabel" id="matSeg">
+              <button type="button" data-rate="5.5"  aria-pressed="true">Architectural</button>
+              <button type="button" data-rate="7.25" aria-pressed="false">Impact-rated</button>
+              <button type="button" data-rate="12"   aria-pressed="false">Steel</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label id="stLabel">Stories</label>
+            <div class="seg" role="group" aria-labelledby="stLabel" id="stSeg">
+              <button type="button" data-mult="1"    aria-pressed="true">One</button>
+              <button type="button" data-mult="1.12" aria-pressed="false">Two</button>
+              <button type="button" data-mult="1.25" aria-pressed="false">Three</button>
+            </div>
+          </div>
+
+          <div class="est-why">
+            <h4>What moves the number</h4>
+            <p>Pitch steep enough to need staging. How many layers of old shingle are up there. Decking that's soft once we pull the felt back. And whether a dumpster can get within throwing distance of the house.</p>
+            <p>All four turn up on the inspection, which is why we do that part free.</p>
+          </div>
+        </div>
+
+        <div class="est-out rv d2">
+          <div class="k">Estimated range</div>
+          <div class="fig" id="estFig">$10,600 – $13,500</div>
+          <div class="sub" id="estSub">Architectural asphalt · 2,200 sq ft · one story</div>
+          <ul>
+            <li><span>Tear-off &amp; disposal</span><span>Included</span></li>
+            <li><span>Ice &amp; water shield</span><span>Included</span></li>
+            <li><span>Workmanship warranty</span><span>10 years</span></li>
+            <li><span>Deck repair</span><span>At cost, if needed</span></li>
+          </ul>
+          <p class="est-note">Demo figures for illustration only. A real number needs someone on a ladder — pitch, layers, decking and access all move it.</p>
+          <a href="#contact" class="btn btn-y">Book the free inspection
+            <svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROCESS ── -->
+  <section class="proc" id="process">
+    <div class="wrap">
+      <div class="proc-head">
+        <span class="kicker rv">04 / How it goes</span>
+        <h2 class="disp rv d1">Five steps, <em>no surprises.</em></h2>
+      </div>
+
+      <div class="proc-rail" id="procRail">
+        <div class="proc-line"><i id="procFill"></i></div>
+        <div class="proc-steps">
+          <div class="step" data-i="0"><div class="dot">01</div><h3>Inspection</h3><p>We get on the roof and into the attic. Photos of everything, including the parts that are fine.</p><div class="meta">45 min · free</div></div>
+          <div class="step" data-i="1"><div class="dot">02</div><h3>Line-item quote</h3><p>Every material and quantity written out. Compare it against anyone else's, line for line.</p><div class="meta">Same week</div></div>
+          <div class="step" data-i="2"><div class="dot">03</div><h3>Insurance</h3><p>If it's a storm claim we meet your adjuster on the roof so the scope gets agreed once.</p><div class="meta">We handle it</div></div>
+          <div class="step" data-i="3"><div class="dot">04</div><h3>Install</h3><p>Yard tarped, magnets run twice, dumpster gone the same evening.</p><div class="meta">Most roofs: 1 day</div></div>
+          <div class="step" data-i="4"><div class="dot">05</div><h3>Walk &amp; warranty</h3><p>We walk it with you before we invoice. Ten-year workmanship warranty in writing.</p><div class="meta">10-yr warranty</div></div>
+        </div>
+      </div>
+
+      <div class="tript">
+        <figure class="rv"><div class="tp"><img src="images/work-1.jpg" alt="Close view of a nail gun setting a shingle course on a roof deck" loading="lazy"></div><figcaption>Six nails a shingle — not four</figcaption></figure>
+        <figure class="rv d1"><div class="tp"><img src="images/work-2.jpg" alt="Roofer rolling out synthetic underlayment across bare roof decking" loading="lazy"></div><figcaption>Synthetic underlayment, never felt</figcaption></figure>
+        <figure class="rv d2"><div class="tp"><img src="images/crew.jpg" alt="A roofer's tool belt and safety harness resting on new underlayment" loading="lazy"></div><figcaption>Harnessed, every roof, every time</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WORK ── -->
+  <section class="gal on-light" id="work" data-light>
+    <div class="wrap">
+      <div class="gal-head">
+        <div>
+          <span class="kicker rv">05 / Recent work</span>
+          <h2 class="disp rv d1">Around the <em>north metro.</em></h2>
+        </div>
+        <div class="filters rv d2" role="group" aria-label="Filter projects by trade" id="filters">
+          <button type="button" data-cat="all" aria-pressed="true">All</button>
+          <button type="button" data-cat="roofing" aria-pressed="false">Roofing</button>
+          <button type="button" data-cat="siding" aria-pressed="false">Siding</button>
+          <button type="button" data-cat="gutters" aria-pressed="false">Gutters</button>
+        </div>
+      </div>
+
+      <div class="gal-grid" id="galGrid">
+        <article class="card rv" data-cat="roofing">
+          <div class="ph"><img src="images/proj-1.jpg" alt="Two-storey home at dusk with warm lit windows and a new dark roof" loading="lazy"></div>
+          <div class="cap"><div><h3>Full tear-off &amp; reroof</h3><div class="loc">Blaine · 2,850 sq ft</div></div><span class="cat">Roofing</span></div>
+        </article>
+        <article class="card rv d1" data-cat="siding">
+          <div class="ph"><img src="images/proj-2.jpg" alt="Craftsman style home with stone columns and navy gable siding" loading="lazy"></div>
+          <div class="cap"><div><h3>Fiber cement &amp; trim</h3><div class="loc">Coon Rapids · full exterior</div></div><span class="cat">Siding</span></div>
+        </article>
+        <article class="card rv d2" data-cat="roofing">
+          <div class="ph"><img src="images/proj-3.jpg" alt="Tan two-storey house with a dark shingle roof and white garage" loading="lazy"></div>
+          <div class="cap"><div><h3>Hail claim rebuild</h3><div class="loc">Andover · insurance</div></div><span class="cat">Roofing</span></div>
+        </article>
+        <article class="card rv" data-cat="roofing">
+          <div class="ph"><img src="images/proj-4.jpg" alt="Brick home mid re-roof with crew working across the front elevation" loading="lazy"></div>
+          <div class="cap"><div><h3>Steep-pitch tear-off</h3><div class="loc">Ham Lake · 12/12 pitch</div></div><span class="cat">Roofing</span></div>
+        </article>
+        <article class="card rv d1" data-cat="gutters">
+          <div class="ph"><img src="images/proj-5.jpg" alt="Brick house with snow across the roof and clean gutter line" loading="lazy"></div>
+          <div class="cap"><div><h3>Ice dam &amp; gutter rebuild</h3><div class="loc">Fridley · attic vented</div></div><span class="cat">Gutters</span></div>
+        </article>
+        <article class="card rv d2" data-cat="siding">
+          <div class="ph"><img src="images/proj-6.jpg" alt="Blue grey lap siding on a suburban home with white trim" loading="lazy"></div>
+          <div class="cap"><div><h3>Steel siding &amp; soffit</h3><div class="loc">Spring Lake Park</div></div><span class="cat">Siding</span></div>
+        </article>
+      </div>
+      <p class="lede rv" id="galEmpty" style="display:none;margin-top:2rem">No projects in that trade yet — try another filter.</p>
+    </div>
+  </section>
+
+  <!-- ── PROOF ── -->
+  <section class="proof">
+    <div class="wrap">
+      <span class="kicker rv">06 / What people say</span>
+      <div class="rev-grid">
+        <div class="rev rv">
+          <div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <p>“Hail took out half the block. Ironridge had a tarp on my roof the same night and sat on the roof with my adjuster the next week. I did almost nothing.”</p>
+          <div class="who">Karen S. · Blaine</div>
+        </div>
+        <div class="rev rv d1">
+          <div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <p>“Third quote I got, and the only one that was itemised. They found rotten decking over the porch that two other guys missed and charged me what the plywood cost.”</p>
+          <div class="who">Marcus D. · Andover</div>
+        </div>
+        <div class="rev rv d2">
+          <div class="stars" aria-label="5 out of 5">★★★★★</div>
+          <p>“Ice dams every winter for six years. They fixed the attic ventilation instead of just selling me heat cable. First winter with no ice.”</p>
+          <div class="who">Jen &amp; Paul R. · Fridley</div>
+        </div>
+      </div>
+      <div class="trust">
+        <div class="rv"><div class="n"><span data-count="1400">1,400</span>+</div><div class="l">Roofs since 2009</div></div>
+        <div class="rv d1"><div class="n">10<span style="font-size:.5em">yr</span></div><div class="l">Workmanship warranty</div></div>
+        <div class="rv d2"><div class="n">24<span style="font-size:.5em">hr</span></div><div class="l">Emergency tarping</div></div>
+        <div class="rv d3"><div class="n">5.0</div><div class="l">Licensed &amp; insured in MN</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker rv">07 / Get started</span>
+        <h2 class="disp-sm rv d1">Free inspection, <em>no pressure.</em></h2>
+        <p class="lede rv d1">We'll tell you if your roof has five years left in it. Plenty of them do.</p>
+
+        <div class="rv d2" style="margin-top:1.8rem">
+          <div class="ci">
+            <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012 4.2 2 2 0 014 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L7.9 9.9a16 16 0 006.2 6.2l1.3-1.3a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0122 16.9z"/></svg>
+            <div><div class="lab">Call or text</div><div class="val"><a href="tel:+16124038376">(612) 403-8376</a></div></div>
+          </div>
+          <div class="ci">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+            <div><div class="lab">Email</div><div class="val"><a href="mailto:office@ironridgemn.com">office@ironridgemn.com</a></div></div>
+          </div>
+          <div class="ci">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><div class="lab">Shop</div><div class="val">1180 Paul Pkwy NE, Blaine MN</div></div>
+          </div>
+          <div class="ci">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div><div class="lab">Hours</div><div class="val">Mon–Fri 7–6 · Sat 8–2 · storm calls anytime</div></div>
+          </div>
+        </div>
+
+        <div class="c-actions rv d3">
+          <a href="tel:+16124038376" class="btn btn-y">Call now</a>
+          <a href="sms:+16124038376" class="btn btn-o">Text a photo</a>
+        </div>
+      </div>
+
+      <div class="rv d1">
+        <div class="map">
+          <iframe src="https://www.google.com/maps?q=Blaine,+MN+55434&output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  title="Map of the Blaine, Minnesota service area" allowfullscreen></iframe>
+        </div>
+        <p class="map-note">Serving Blaine, Coon Rapids, Andover, Ham Lake, Fridley, Spring Lake Park and the surrounding north metro.</p>
+      </div>
+    </div>
+
+    <div class="closing">
+      <div class="closing-bg"><img id="closeImg" src="images/winter.jpg" alt="Snow covered roof line with clean gutters and chimneys" loading="lazy"></div>
+      <div class="closing-in">
+        <div class="wrap">
+          <span class="kicker">Booking 3–4 weeks out</span>
+          <h2>Get on the schedule <em>before the snow.</em></h2>
+          <a href="tel:+16124038376" class="btn btn-y">Call (612) 403-8376
+            <svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="f-grid">
+        <div>
+          <span class="brand">Iron<i>ridge</i><span>Est. 2009</span></span>
+          <p>Roofing, storm response, gutters and siding for the north metro. Licensed and insured in Minnesota.</p>
+        </div>
+        <div class="f-col">
+          <h4>Contact</h4>
+          <a href="tel:+16124038376">(612) 403-8376</a>
+          <a href="mailto:office@ironridgemn.com">office@ironridgemn.com</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Blaine+MN+55434" target="_blank" rel="noopener">1180 Paul Pkwy NE, Blaine</a>
+        </div>
+        <div class="f-col">
+          <h4>Sections</h4>
+          <a href="#services">Services</a>
+          <a href="#materials">Materials</a>
+          <a href="#estimate">Instant estimate</a>
+          <a href="#work">Recent work</a>
+        </div>
+      </div>
+      <div class="f-base">
+        <p>© 2026 Ironridge Roofing &amp; Exteriors · Blaine, MN</p>
+        <p><b>Design demo.</b> Ironridge is a fictional business — photography is licensed stock, and the projects, reviews and prices are written to show the design.</p>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="mbar" id="mbar">
+  <div class="in">
+    <a href="tel:+16124038376"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012 4.2 2 2 0 014 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L7.9 9.9a16 16 0 006.2 6.2l1.3-1.3a2 2 0 012.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0122 16.9z"/></svg>Call</a>
+    <a href="#estimate"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h4"/></svg>Estimate</a>
+    <a href="sms:+16124038376"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Text</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var doc = document, root = doc.body;
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  /* hero entrance, with the end state pinned so a frozen renderer still shows it */
+  var hero = doc.getElementById('top');
+  requestAnimationFrame(function(){ hero.classList.add('ready'); });
+  setTimeout(function(){ hero.classList.add('shown'); }, 1800);
+
+  /* ── menu ── */
+  var menu = doc.getElementById('menu'),
+      burger = doc.getElementById('navburger'),
+      closeBtn = doc.getElementById('menuclose');
+  function setMenu(open){
+    menu.classList.toggle('open', open);
+    root.classList.toggle('locked', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(!open) burger.focus();
+  }
+  burger.addEventListener('click', function(){ setMenu(true); });
+  closeBtn.addEventListener('click', function(){ setMenu(false); });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+  doc.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && menu.classList.contains('open')) setMenu(false);
+  });
+
+  /* ── reveals, with a guaranteed-visible fallback ── */
+  var revealables = doc.querySelectorAll('.rv');
+  function revealAll(){ revealables.forEach(function(el){ el.classList.add('in'); }); }
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+    revealables.forEach(function(el){ io.observe(el); });
+    setTimeout(revealAll, 3500);
+  } else { revealAll(); }
+
+  /* ── count-ups (targets already in the HTML) ── */
+  if('IntersectionObserver' in window && !reduce){
+    var cio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el = e.target, target = parseFloat(el.dataset.count);
+        cio.unobserve(el);
+        if(isNaN(target)) return;
+        var t0 = performance.now(), dur = 1200;
+        (function tick(now){
+          var k = Math.min((now - t0) / dur, 1);
+          el.textContent = Math.round(target * (1 - Math.pow(1 - k, 3))).toLocaleString('en-US');
+          if(k < 1) requestAnimationFrame(tick);
+          else el.textContent = target.toLocaleString('en-US');
+        })(performance.now());
+      });
+    }, {threshold:.6});
+    doc.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+  }
+
+  /* ── material compare slider ── */
+  var cmp = doc.getElementById('cmp'), cmpRange = doc.getElementById('cmpRange');
+  function drawCmp(){ cmp.style.setProperty('--p', cmpRange.value + '%'); }
+  cmpRange.addEventListener('input', drawCmp);
+  drawCmp();
+
+  /* ── instant estimate ── */
+  var sqft = doc.getElementById('sqft'),
+      sqftOut = doc.getElementById('sqftOut'),
+      estFig = doc.getElementById('estFig'),
+      estSub = doc.getElementById('estSub'),
+      matSeg = doc.getElementById('matSeg'),
+      stSeg  = doc.getElementById('stSeg'),
+      SPREAD = 0.12;
+
+  function pressed(group){ return group.querySelector('[aria-pressed="true"]'); }
+  function money(n){ return '$' + (Math.round(n / 100) * 100).toLocaleString('en-US'); }
+
+  function recalc(){
+    var area = +sqft.value,
+        matBtn = pressed(matSeg), stBtn = pressed(stSeg),
+        rate = +matBtn.dataset.rate, mult = +stBtn.dataset.mult,
+        mid = area * rate * mult;
+    sqftOut.textContent = area.toLocaleString('en-US');
+    estFig.textContent = money(mid * (1 - SPREAD)) + ' – ' + money(mid * (1 + SPREAD));
+    estSub.textContent = matBtn.textContent.trim() + ' · ' + area.toLocaleString('en-US') +
+                         ' sq ft · ' + stBtn.textContent.trim().toLowerCase() +
+                         ' stor' + (stBtn.textContent.trim() === 'One' ? 'y' : 'ies');
+  }
+  function wireSeg(group){
+    group.addEventListener('click', function(e){
+      var b = e.target.closest('button');
+      if(!b) return;
+      group.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      recalc();
+    });
+  }
+  wireSeg(matSeg); wireSeg(stSeg);
+  sqft.addEventListener('input', recalc);
+  recalc();
+
+  /* ── gallery filters ── */
+  var filters = doc.getElementById('filters'),
+      cards = Array.prototype.slice.call(doc.querySelectorAll('#galGrid .card')),
+      galEmpty = doc.getElementById('galEmpty');
+  filters.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if(!b) return;
+    var cat = b.dataset.cat, shown = 0;
+    filters.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+    cards.forEach(function(c){
+      var show = cat === 'all' || c.dataset.cat === cat;
+      c.classList.toggle('hide', !show);
+      if(show) shown++;
+    });
+    galEmpty.style.display = shown ? 'none' : 'block';
+  });
+
+  /* ── one rAF-batched scroll handler ── */
+  var nav = doc.getElementById('nav'),
+      mbar = doc.getElementById('mbar'),
+      heroImg = doc.getElementById('heroImg'),
+      closeImg = doc.getElementById('closeImg'),
+      lightBands = Array.prototype.slice.call(doc.querySelectorAll('[data-light]')),
+      svcItems = Array.prototype.slice.call(doc.querySelectorAll('.svc-item')),
+      svcNum = doc.getElementById('svcNum'),
+      procRail = doc.getElementById('procRail'),
+      procFill = doc.getElementById('procFill'),
+      steps = Array.prototype.slice.call(doc.querySelectorAll('.step')),
+      NAV_H = 72,
+      ticking = false;
+
+  function clamp(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
+
+  function frame(){
+    ticking = false;
+    var y = window.pageYOffset, vh = window.innerHeight;
+
+    var past = y > vh * 0.7;
+    nav.classList.toggle('show', past);
+    mbar.classList.toggle('show', past);
+
+    var onLight = false;
+    for(var i = 0; i < lightBands.length; i++){
+      var r = lightBands[i].getBoundingClientRect();
+      if(r.top < NAV_H && r.bottom > 0){ onLight = true; break; }
+    }
+    nav.classList.toggle('light', onLight);
+
+    /* which service is under the reading line */
+    var active = 0;
+    for(var s = 0; s < svcItems.length; s++){
+      if(svcItems[s].getBoundingClientRect().top < vh * 0.55) active = s;
+    }
+    if(svcNum) svcNum.textContent = '0' + (active + 1);
+
+    /* timeline fill + step activation */
+    if(procRail){
+      var pr = procRail.getBoundingClientRect();
+      if(pr.top < vh && pr.bottom > 0){
+        var p = clamp((vh * 0.78 - pr.top) / Math.max(pr.height, 1));
+        if(procFill) procFill.style.width = (p * 100) + '%';
+        var upto = Math.round(p * steps.length);
+        steps.forEach(function(el, n){ el.classList.toggle('on', n < upto); });
+      }
+    }
+
+    if(reduce) return;
+
+    if(y < vh * 1.4){
+      heroImg.style.transform = 'translateY(' + (y * 0.2) + 'px)';
+      var hi = hero.querySelector('.hero-in');
+      hi.style.opacity = String(clamp(1 - y / (vh * 0.55)));
+      hi.style.transform = 'translateY(' + (-y * 0.12) + 'px)';
+    }
+    if(closeImg){
+      var cr = closeImg.parentNode.parentNode.getBoundingClientRect();
+      if(cr.top < vh && cr.bottom > 0){
+        closeImg.style.transform = 'translateY(' + ((cr.top - vh) * 0.05) + 'px)';
+      }
+    }
+  }
+
+  window.addEventListener('scroll', function(){
+    if(!ticking){ requestAnimationFrame(frame); ticking = true; }
+  }, {passive:true});
+  window.addEventListener('resize', frame);
+  frame();
+  window.addEventListener('load', frame);
+})();
+</script>
+</body>
+</html>
